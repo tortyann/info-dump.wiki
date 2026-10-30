@@ -1,6 +1,6 @@
 Welcome to the info-dump wiki!
 
-I. [AI Topics]()
+I. [AI Topics](https://github.com/tortyann/info-dump/wiki/AI-Topics)
 1. [how dangerous is it to give access to an AI tool to gmail?](https://github.com/tortyann/info-dump/wiki/how-dangerous-is-it-to-give-access-to-an-AI-tool-to-gmail%3F)
 
 
