@@ -1,3 +1,9 @@
 Welcome to the info-dump wiki!
 
 1. [how dangerous is it to give access to an AI tool to gmail?](https://github.com/tortyann/info-dump/wiki/how-dangerous-is-it-to-give-access-to-an-AI-tool-to-gmail%3F)
+
+
+
+
+
+II. SAP specific information](https://github.com/tortyann/info-dump/wiki/SAP-specific-info)
