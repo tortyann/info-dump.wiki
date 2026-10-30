@@ -8,3 +8,4 @@ I. [AI Topics](https://github.com/tortyann/info-dump/wiki/AI-Topics)
 
 
 II. [SAP specific information](https://github.com/tortyann/info-dump/wiki/SAP-specific-info)
+1. [Finding released and deprecated APIs](https://github.com/tortyann/info-dump/wiki/Finding-Released-APIs-and-Deprecated-Objects)
